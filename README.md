@@ -9,6 +9,8 @@
 > **Live Demo:** https://amurlaniakea.github.io/polariton-lab/ · **Repo:** https://github.com/amurlaniakea/polariton-lab
 > **Autor:** Pedro Sordo Martínez ([MagoPredator](https://dev.to/magopredator) · SPAIN) — `amurlaniakea@gmail.com`
 
+![PolaritonLab Preview](./assets/preview.png)
+
 ---
 
 ## 🇪🇸 Español
