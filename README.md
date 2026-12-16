@@ -3,31 +3,46 @@
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0--deps%20Vanilla%20JS-brightgreen.svg)](#)
-[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-00f0ff.svg)](https://amurlaniakea.github.io/polariton-lab/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-00f0ff.svg)](https://amurlaniakea.github.io/polariton-lab/)
 
-> **«Tecnósfera al servicio de la Biósfera.» — «La Paz Es El Camino.»**  
-> **Autor:** Pedro Sordo Martínez ([MagoPredator](https://dev.to/magopredator) · SPAIN) — [@amurlaniakea](https://github.com/amurlaniakea)
-
----
-
-## 🌐 Selección de Idioma / Choix de la langue / Language Selection
-- [Español (ES)](#-español)
-- [Français (FR)](#-français)
-- [English (EN)](#-english)
+> **«Tecnósfera al servicio de la Biósfera.» — «La Paz Es El Camino.»**
+> **Live Demo:** https://amurlaniakea.github.io/polariton-lab/ · **Repo:** https://github.com/amurlaniakea/polariton-lab
+> **Autor:** Pedro Sordo Martínez ([MagoPredator](https://dev.to/magopredator) · SPAIN) — `amurlaniakea@gmail.com`
 
 ---
 
 ## 🇪🇸 Español
-**PolaritonLab** es un laboratorio web educativo interactivo de nivel universitario (física del estado sólido, fotónica cuántica y ciencia de materiales), construido con arquitectura **cero dependencias** (`HTML5 / CSS3 / JavaScript Vanilla` + `Canvas 2D`) e interfaz trilingüe (**ES / FR / EN**).
-### Módulos Interactivos
-1. **Introducción Conceptual:** Cuasipartículas híbridas luz-materia, coeficientes de Hopfield ($|X_k|^2, |C_k|^2$) y comparativa de masa efectiva ($m^* \sim 10^{-5} m_e$), velocidad y no linealidad.
-2. **Física del Acoplamiento Fuerte:** Microcavidades DBR + pozo cuántico, regímenes de Purcell vs. desdoblamiento de Rabi ($\Omega_R$), curva de dispersión interactiva $E(k)$ con cruce evitado (*anticrossing*) entre Polaritón Inferior (LP) y Superior (UP), y ciclo animado de oscilación de Rabi.
-3. **Taxonomía de los Polaritones:** Excitón-polaritones, Plasmón-polaritones de superficie (SPP) con decaimiento evanescente metal-dieléctrico y Fonón-polaritones (banda Reststrahlen en cristales polares).
-4. **Fenómenos Cuánticos Macroscópicos:** Condensación de Bose-Einstein (BEC) a temperatura ambiente y superfluidez de la luz (criterio de Landau frente a defectos).
-5. **Aplicaciones Tecnológicas:** Láseres de polaritones sin inversión de población, puertas lógicas totalmente ópticas y química polaritónica (paisajes de energía potencial bajo acoplamiento fuerte vibracional).
+**PolaritonLab** es un laboratorio educativo universitario interactivo (**0-deps**: HTML5, CSS3 y JavaScript Vanilla) sobre **polaritones** y **acoplamiento fuerte luz-materia**, con selector de idioma (**ES / FR / EN**) y modo oscuro/claro (`data-theme`).
+- **Módulo 1 (Introducción):** Cuasipartículas híbridas, coeficientes de Hopfield y comparativa de masa efectiva, velocidad y no linealidad.
+- **Módulo 2 (Acoplamiento Fuerte):** Microcavidades DBR + pozo cuántico, Purcell vs. desdoblamiento de Rabi, dispersión interactiva $E(k)$ con cruce evitado (LP/UP) y ciclo animado.
+- **Módulo 3 (Taxonomía):** Excitón-polaritones, plasmón-polaritones de superficie (SPP) y fonón-polaritones (banda Reststrahlen).
+- **Módulo 4 (Cuántica Macroscópica):** BEC a temperatura ambiente y superfluidez de la luz.
+- **Módulo 5 (Aplicaciones):** Láseres sin inversión de población, computación óptica y química polaritónica.
 
 ---
 
 ## 🇫🇷 Français
-**PolaritonLab** est un laboratoire éducatif interactif de niveau universitaire dédié à la physique des polaritons et au couplage fort lumière-matière, développé **sans dépendances externes** (`HTML5 / CSS3 / JS Vanilla`) avec interface trilingue (**ES / FR / EN**).
-- **Modules :** Cuasiparticules hybrides et coefficients de Hopfield, couplage fort et anticroisement (*Rabi splitting* $\Omega_R$), taxonomie (exciton-, plasmon- et phonon-polaritons), condensation de Bose-Einstein (BEC) à température ambiante, superfluidité de la lumière et applications (lasers sans inversion, portes optiques, chimie polaritonique).
+**PolaritonLab** est un laboratoire éducatif universitaire interactif (**0-deps** : HTML5, CSS3 et JS Vanilla) dédié aux **polaritons** et au **couplage fort lumière-matière**, avec sélecteur **ES / FR / EN** et thème sombre/clair.
+- **Module 1 (Introduction) :** Quasiparticules hybrides, coefficients de Hopfield, masse effective et non-linéarités.
+- **Module 2 (Couplage Fort) :** Microcavités DBR + puits quantique, Purcell vs. dédoublement de Rabi, dispersion $E(k)$ avec anticroisement (LP/UP) et animation.
+- **Module 3 (Taxonomie) :** Exciton-, plasmon- de surface (SPP) et phonon-polaritons (bande Reststrahlen).
+- **Module 4 (Quantique Macroscopique) :** Condensat de Bose-Einstein (CBE) ambiant et superfluidité de la lumière.
+- **Module 5 (Applications) :** Lasers sans inversion de population, logique optique et chimie polaritonique.
+
+---
+
+## 🇬🇧 English
+**PolaritonLab** is an interactive university-level web laboratory (**0-deps**: HTML5, CSS3, Vanilla JS) on **polaritons** and **strong light-matter coupling**, with **ES / FR / EN** switching and dark/light themes.
+- **Modules 1–5:** Hybrid quasiparticles & Hopfield weights, DBR quantum microcavity & Rabi splitting dispersion ($E(k)$ LP/UP), EP/SPP/SPhP taxonomy, room-temperature BEC & superfluidity, and polariton lasers, optical logic & polaritonic chemistry.
+
+## 🧪 Uso Local y Pruebas / Local Usage & Tests
+`python3 -m http.server 8000` y `node --test tests/*.test.js`
+
+## 📚 Referencias / References (DOI)
+- Weisbuch et al. (1992). *Phys. Rev. Lett.* **69**, 3314. DOI: `10.1103/PhysRevLett.69.3314`
+- Kasprzak et al. (2006). *Nature* **443**, 409–414. DOI: `10.1038/nature05131`
+- Amo et al. (2009). *Nature Phys.* **5**, 805–810. DOI: `10.1038/nphys1364`
+- Ebbesen (2016). *Acc. Chem. Res.* **49**, 2403–2412. DOI: `10.1021/acs.accounts.6b00295`
+
+## ⚖️ Licencia / License
+**AGPL-3.0-or-later** — Pedro Sordo Martínez (`MagoPredator` · SPAIN) — [`LICENSE`](./LICENSE).
