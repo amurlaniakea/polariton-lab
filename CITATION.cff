@@ -12,3 +12,11 @@ url: "https://amurlaniakea.github.io/polariton-lab/"
 license: "AGPL-3.0-or-later"
 version: "1.0.0"
 date-released: "2026-12-16"
+doi: "10.5281/zenodo.25344245"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25344246"
+    description: "DOI of version v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25344245"
+    description: "Concept DOI (all versions, always resolves to the latest)"
