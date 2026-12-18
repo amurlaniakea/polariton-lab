@@ -70,7 +70,7 @@
 ## 📧 Contacto / Contact
 - **Autor**: Pedro Sordo Martínez
 - **e-mail**: amurlaniakea@gmail.com
-- **Hugging Face**: [MagoPredator](https://huggingface.co/MagoPredator)
+- **Blog**: [dev.to/magopredator](https://dev.to/magopredator)
 
 ## ⚖️ Licencia / License
 **AGPL-3.0-or-later** — Pedro Sordo Martínez (`MagoPredator` · SPAIN) — [`LICENSE`](./LICENSE).
